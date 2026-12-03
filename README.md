@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/panzerschrank-logo-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/panzerschrank-logo-dark.svg">
+  <img src="docs/images/panzerschrank-logo-dark.svg" alt="panzerschrank" height="56">
+</picture>
+
 # panzerschrank
 
 Encrypts small secrets for your Go app's database: API tokens, passwords

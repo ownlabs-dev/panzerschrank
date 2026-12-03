@@ -2,15 +2,15 @@
 type: Go Function
 title: Key file
 description: OpenKeyFile and LoadOrCreateKey read the raw 32-byte key from a file and create it atomically with mode 0600 if it is missing; an existing file is never overwritten.
-resource: https://github.com/danielgtmn/panzerschrank/blob/main/keyfile.go
+resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/keyfile.go
 tags: [api, keys, filesystem]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: code
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/keyfile.go
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/keyfile.go
     title: keyfile.go
   - id: commit-keyfile
-    resource: https://github.com/danielgtmn/panzerschrank/commit/d2e422f
+    resource: https://github.com/ownlabs-dev/panzerschrank/commit/d2e422f
     title: "fix(keyfile): never expose a partly written key file"
     last_modified: 2026-11-25
 ---

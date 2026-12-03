@@ -3,16 +3,16 @@ type: Playbook
 title: Development
 description: How panzerschrank is built and tested locally and in CI, and which tests pin behaviour that must not change.
 tags: [testing, ci, fuzzing]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: wiki-dev
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/wiki/Development.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/wiki/Development.md
     title: "Wiki: Development"
   - id: ci
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/.github/workflows/ci.yml
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/.github/workflows/ci.yml
     title: ci.yml
   - id: agents
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/AGENTS.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/AGENTS.md
     title: AGENTS.md
 ---
 

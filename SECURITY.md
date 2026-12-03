@@ -6,7 +6,7 @@ panzerschrank protects secrets that apps store in their databases, so security r
 
 **Please do not open a public issue.** Report it privately instead:
 
-1. Go to [Security → Report a vulnerability](https://github.com/danielgtmn/panzerschrank/security/advisories/new).
+1. Go to [Security → Report a vulnerability](https://github.com/ownlabs-dev/panzerschrank/security/advisories/new).
 2. Describe what is affected, how to reproduce it (ideally a Go test), and what an attacker gains. Add the version from your `go.mod`. Never include real keys or secrets.
 
 You get an answer within a week. Once a fix is released, the advisory is published, and you are credited unless you prefer not to be.

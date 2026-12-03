@@ -3,13 +3,13 @@ type: Decision
 title: Standard library only
 description: No module dependencies and no go.sum; cryptography only from crypto/aes, crypto/cipher and crypto/rand; CI fails otherwise.
 tags: [dependencies, ci]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: agents
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/AGENTS.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/AGENTS.md
     title: AGENTS.md
   - id: ci
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/.github/workflows/ci.yml
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/.github/workflows/ci.yml
     title: ci.yml
 ---
 

@@ -3,13 +3,13 @@ type: Decision
 title: No secret material in errors
 description: Every failure to open is the single ErrDecrypt without detail, and errors about keys never quote the key.
 tags: [security, errors]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: agents
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/AGENTS.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/AGENTS.md
     title: AGENTS.md
   - id: code
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/panzerschrank.go
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/panzerschrank.go
     title: panzerschrank.go
 ---
 

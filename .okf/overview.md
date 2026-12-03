@@ -2,25 +2,25 @@
 type: Library
 title: panzerschrank
 description: Go library that encrypts small secrets for an app's database with AES-256-GCM, the key outside the database and the secret's name as additional authenticated data.
-resource: https://github.com/danielgtmn/panzerschrank
+resource: https://github.com/ownlabs-dev/panzerschrank
 tags: [go, crypto, secrets, aes-gcm]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: readme
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/README.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/README.md
     title: README
   - id: agents
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/AGENTS.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/AGENTS.md
     title: AGENTS.md
   - id: commit-feat
-    resource: https://github.com/danielgtmn/panzerschrank/commit/7bd6404
+    resource: https://github.com/ownlabs-dev/panzerschrank/commit/7bd6404
     title: "feat: encrypt small secrets with AES-256-GCM"
     last_modified: 2026-11-25
 ---
 
 # Overview
 
-panzerschrank seals small secrets (API tokens, passwords for other services, secret environment variables) so an app can store them in its database. A copy of the database alone reveals nothing, because the key lives outside it.[^readme] Module path: `github.com/danielgtmn/panzerschrank`, Go 1.26, standard library only.
+panzerschrank seals small secrets (API tokens, passwords for other services, secret environment variables) so an app can store them in its database. A copy of the database alone reveals nothing, because the key lives outside it.[^readme] Module path: `github.com/ownlabs-dev/panzerschrank`, Go 1.26, standard library only.
 
 It replaces two near-identical copies that lived in gpanel (`internal/secrets`) and static-hosting (`backend/internal/secrets`), so the code exists and is tested once.[^agents][^commit-feat]
 

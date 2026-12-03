@@ -2,15 +2,15 @@
 type: Go Type
 title: Box
 description: Holds one AES-256-GCM key and seals and opens secrets bound to a name; safe for concurrent use.
-resource: https://github.com/danielgtmn/panzerschrank/blob/main/panzerschrank.go
+resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/panzerschrank.go
 tags: [api, aes-gcm]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: code
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/panzerschrank.go
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/panzerschrank.go
     title: panzerschrank.go
   - id: wiki-start
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/wiki/Getting-Started.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/wiki/Getting-Started.md
     title: "Wiki: Getting started"
 ---
 

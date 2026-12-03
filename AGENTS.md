@@ -77,6 +77,6 @@ tested end to end, say so explicitly.
 - **Releases are made by hand from `main`:** run the Release workflow
   (`gh workflow run release.yml --ref main`). It tags the next version
   computed from the commits (`fix:` patch, `feat:` minor, `!` major) and
-  publishes a GitHub release. Apps then `go get github.com/danielgtmn/panzerschrank@vX.Y.Z`.
+  publishes a GitHub release. Apps then `go get github.com/ownlabs-dev/panzerschrank@vX.Y.Z`.
   There is no release branch. A pushed version is permanent (the Go module
   proxy keeps it), so release on purpose, not on every merge.

@@ -3,13 +3,13 @@ type: Playbook
 title: Keys
 description: Where the 32-byte key lives (key file or environment), how to back it up apart from the database, and how to rotate it by hand.
 tags: [keys, backup, rotation, operations]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: wiki-keys
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/wiki/Keys.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/wiki/Keys.md
     title: "Wiki: Keys"
   - id: readme
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/README.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/README.md
     title: README
 ---
 

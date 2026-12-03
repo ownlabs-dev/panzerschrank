@@ -3,13 +3,13 @@ type: Decision
 title: The key file is never overwritten
 description: A key file of the wrong size is an error, never a reason to make a new key; a new file is created atomically via temp file and hard link.
 tags: [keys, filesystem, durability]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: agents
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/AGENTS.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/AGENTS.md
     title: AGENTS.md
   - id: commit-keyfile
-    resource: https://github.com/danielgtmn/panzerschrank/commit/d2e422f
+    resource: https://github.com/ownlabs-dev/panzerschrank/commit/d2e422f
     title: "fix(keyfile): never expose a partly written key file"
     last_modified: 2026-11-25
 ---

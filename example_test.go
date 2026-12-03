@@ -6,7 +6,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/danielgtmn/panzerschrank"
+	"github.com/ownlabs-dev/panzerschrank"
 )
 
 // The key lives in a file next to the database and is created on first

@@ -4,17 +4,17 @@ title: Apps using panzerschrank
 description: Which apps use or are meant to use panzerschrank (gpanel, static-hosting, sesam) and how their existing data opens.
 tags: [consumers, migration]
 status: draft
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 stale_after: 2027-05-28
 sources:
   - id: wiki-home
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/wiki/Home.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/wiki/Home.md
     title: "Wiki: Home"
   - id: wiki-format
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/wiki/Format.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/wiki/Format.md
     title: "Wiki: Format"
   - id: agents
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/AGENTS.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/AGENTS.md
     title: AGENTS.md
 ---
 

@@ -3,18 +3,18 @@ type: Decision
 title: Release by hand from main
 description: Releases are tagged by running the Release workflow on main by hand; the earlier release branch was dropped.
 tags: [release, ci]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: commit-release-main
-    resource: https://github.com/danielgtmn/panzerschrank/commit/4d70f15
+    resource: https://github.com/ownlabs-dev/panzerschrank/commit/4d70f15
     title: "ci: release by hand from main instead of a release branch"
     last_modified: 2026-11-28
   - id: commit-release-branch
-    resource: https://github.com/danielgtmn/panzerschrank/commit/03cf4bf
+    resource: https://github.com/ownlabs-dev/panzerschrank/commit/03cf4bf
     title: "ci: release only from the release branch"
     last_modified: 2026-11-25
   - id: release-yml
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/.github/workflows/release.yml
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/.github/workflows/release.yml
     title: release.yml
 ---
 

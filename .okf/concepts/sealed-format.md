@@ -3,16 +3,16 @@ type: Data Format
 title: Stored format
 description: Sealed data is nonce(12) || ciphertext || tag(16) with AES-256-GCM, the name as AAD and standard base64 for strings; apps have stored it, so it never changes.
 tags: [format, compatibility, aes-gcm]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: wiki-format
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/wiki/Format.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/wiki/Format.md
     title: "Wiki: Format"
   - id: agents
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/AGENTS.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/AGENTS.md
     title: AGENTS.md
   - id: tests
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/panzerschrank_test.go
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/panzerschrank_test.go
     title: panzerschrank_test.go
 ---
 

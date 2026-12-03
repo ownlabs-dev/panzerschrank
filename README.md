@@ -60,12 +60,14 @@ plain, err := box.Open(append(nonce, ct...), row.Name)
 ## Install
 
 ```sh
-go get github.com/danielgtmn/panzerschrank@latest
+go get github.com/ownlabs-dev/panzerschrank@latest
 ```
+
+The module moved from `github.com/danielgtmn/panzerschrank` to `github.com/ownlabs-dev/panzerschrank`. Versions up to v0.1.0 stay available under the old path; from v0.2.0 on, require the new one and change the imports. The code is the same.
 
 ## Documentation
 
-The [wiki](https://github.com/danielgtmn/panzerschrank/wiki): getting started, keys and backups, the format, security. The API with examples is on [pkg.go.dev](https://pkg.go.dev/github.com/danielgtmn/panzerschrank).
+The [wiki](https://github.com/ownlabs-dev/panzerschrank/wiki): getting started, keys and backups, the format, security. The API with examples is on [pkg.go.dev](https://pkg.go.dev/github.com/ownlabs-dev/panzerschrank).
 
 ## Development
 

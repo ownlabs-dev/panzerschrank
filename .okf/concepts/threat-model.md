@@ -3,13 +3,13 @@ type: Concept
 title: Threat model
 description: panzerschrank protects a leaked database, tampered values, values moved between rows and leaks through errors, but not a compromised server or a lost key.
 tags: [security]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: wiki-security
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/wiki/Security.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/wiki/Security.md
     title: "Wiki: Security"
   - id: security-md
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/SECURITY.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/SECURITY.md
     title: SECURITY.md
 ---
 

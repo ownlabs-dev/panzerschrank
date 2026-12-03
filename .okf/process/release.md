@@ -3,16 +3,16 @@ type: Playbook
 title: Release
 description: Changes reach main through pull requests with merge commits and Conventional Commits; versions are tagged by a manual Release workflow run on main.
 tags: [release, git, conventional-commits]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: agents
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/AGENTS.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/AGENTS.md
     title: AGENTS.md
   - id: release-yml
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/.github/workflows/release.yml
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/.github/workflows/release.yml
     title: release.yml
   - id: commits-yml
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/.github/workflows/commits.yml
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/.github/workflows/commits.yml
     title: commits.yml
 ---
 
@@ -27,7 +27,7 @@ sources:
 1. Make sure `main` is in a state worth keeping.
 2. `gh workflow run release.yml --ref main` (or Actions → Release).
 3. The tag job computes the next version from commits since the last `v*` tag (`fix:`/`perf:` patch, `feat:` minor, `!`/`BREAKING CHANGE:` major), pushes `v<version>` on `main`'s head; the release job publishes a GitHub release. Without such commits nothing is released.
-4. Apps: `go get github.com/danielgtmn/panzerschrank@vX.Y.Z` (or `@main` for a pseudo-version).
+4. Apps: `go get github.com/ownlabs-dev/panzerschrank@vX.Y.Z` (or `@main` for a pseudo-version).
 5. If the release job fails after tagging: "Re-run failed jobs".[^release-yml]
 
 A pushed version is permanent in the Go module proxy. Why: [Release by hand from main](/decisions/release-from-main.md).

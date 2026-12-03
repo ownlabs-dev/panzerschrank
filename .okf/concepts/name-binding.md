@@ -3,13 +3,13 @@ type: Concept
 title: Name binding
 description: Every secret is sealed under a name used as additional authenticated data; the name is not stored and a value only opens under the same name.
 tags: [aad, design, usage]
-generated: { by: claude-code/claude-opus-5-5, at: 2026-11-28T21:30:00Z }
+generated: { by: claude-code/claude-opus-5-5, at: 2026-12-03T12:00:00Z }
 sources:
   - id: wiki-start
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/wiki/Getting-Started.md
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/wiki/Getting-Started.md
     title: "Wiki: Getting started"
   - id: code
-    resource: https://github.com/danielgtmn/panzerschrank/blob/main/panzerschrank.go
+    resource: https://github.com/ownlabs-dev/panzerschrank/blob/main/panzerschrank.go
     title: panzerschrank.go
 ---
 
